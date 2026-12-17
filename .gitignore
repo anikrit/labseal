@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
+venv/
+# A demo lab contains (encrypted) private keys - never commit one.
+lab/
+demo-lab/
+*.key.enc

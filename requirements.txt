@@ -1,0 +1,3 @@
+# Runtime dependency (the only one). pyca/cryptography wraps OpenSSL and is
+# the de-facto standard, audited crypto library for Python.
+cryptography>=42
