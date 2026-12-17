@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "labseal"
 version = "1.0.0"
+urls = { Homepage = "https://github.com/anikrit/labseal" }
 description = "LabSeal: a PKI-backed, tamper-evident electronic lab notebook (signed, hash-chained, time-stamped, encrypted entries)"
 readme = "README.md"
 license = "MIT"

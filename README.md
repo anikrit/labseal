@@ -1,6 +1,6 @@
 # LabSeal: a PKI-sealed electronic lab notebook
 
-[![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+[![CI](https://github.com/anikrit/labseal/actions/workflows/ci.yml/badge.svg)](https://github.com/anikrit/labseal/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%E2%80%933.13-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -44,7 +44,7 @@ Requirements: Python 3.10 or newer. The only runtime dependency is
 [`cryptography`](https://cryptography.io) (>= 42).
 
 ```bash
-git clone https://github.com/<your-user>/labseal.git
+git clone https://github.com/anikrit/labseal.git
 cd labseal
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
